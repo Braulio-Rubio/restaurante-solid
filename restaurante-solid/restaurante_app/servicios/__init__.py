@@ -1,0 +1,5 @@
+"""Servicios que administran las operaciones del restaurante."""
+
+from servicios.restaurante import Restaurante
+
+__all__ = ["Restaurante"]
